@@ -1,9 +1,9 @@
 {
-  "ranAt": "2026-12-03T20:53:51.736Z",
+  "ranAt": "2026-12-05T02:37:42.348Z",
   "records": {
     "exam-norcet-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 2218,
@@ -39,7 +39,7 @@
     },
     "exam-rrb-nurse-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 365,
@@ -121,7 +121,7 @@
     },
     "exam-pgimer-no-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 243,
@@ -150,7 +150,7 @@
     },
     "exam-osssc-nurse-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 5989,
@@ -183,17 +183,17 @@
       "sourcesTried": 3,
       "official": {
         "status": "partial",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-05",
         "url": "https://www.osssc.gov.in/",
         "fields": {},
         "rejected": [],
-        "contentHash": "f67d385223f0668658ba7a1026d76a1c0bd01b0916c464105b6490cb99ca0b5a",
+        "contentHash": "fd01b4603035b43cd3a8b0951a4d902890c3ebc8ed4ac90bb2c098cc6f36d138",
         "factChecks": []
       }
     },
     "exam-mp-esb-nurse-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 2099,
@@ -222,7 +222,7 @@
     },
     "exam-ukmssb-nurse-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 196,
@@ -245,7 +245,7 @@
       "sourcesTried": 3,
       "official": {
         "status": "partial",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-05",
         "url": "https://ukmssb.org/wp-content/uploads/2026/06/Nursing-officer-Advertisment.pdf",
         "fields": {
           "vacancies": {
@@ -286,7 +286,7 @@
       "sourcesTried": 3,
       "official": {
         "status": "partial",
-        "checkedAt": "2026-12-03",
+        "checkedAt": "2026-12-05",
         "url": "https://hssc.gov.in/file/ac1f23cd-99c4-13a6-819c-32aaa1600063/advertisements",
         "fields": {
           "applicationStart": {
@@ -331,7 +331,7 @@
     },
     "exam-ap-mhsrb-nurse-2026": {
       "status": "consensus",
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-05",
       "fields": {
         "vacancies": {
           "value": 419,
