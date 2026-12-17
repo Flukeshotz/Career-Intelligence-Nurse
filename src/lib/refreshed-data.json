@@ -1,5 +1,5 @@
 {
-  "ranAt": "2026-12-17T01:33:15.652Z",
+  "ranAt": "2026-12-17T23:48:08.121Z",
   "records": {
     "exam-norcet-2026": {
       "status": "consensus",
@@ -196,7 +196,7 @@
       "checkedAt": "2026-12-17",
       "fields": {
         "vacancies": {
-          "value": 2317,
+          "value": 2099,
           "agreeing": 2,
           "of": 3
         },
